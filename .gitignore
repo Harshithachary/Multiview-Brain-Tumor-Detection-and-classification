@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model and training files
+*.h5
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
